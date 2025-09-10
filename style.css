@@ -1,0 +1,16 @@
+
+* {margin:0;padding:0;box-sizing:border-box;font-family:'Courier New', monospace;}
+body {background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#0f2027);background-size:400% 400%;animation:gradientBG 15s ease infinite;color:#fff;min-height:100vh;}
+@keyframes gradientBG {0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+a{color:#00ffe7;text-decoration:none;}
+.glass{background:rgba(255,255,255,0.1);border-radius:16px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.2);padding:2rem;margin:2rem auto;width:80%;max-width:800px;box-shadow:0 8px 32px rgba(0,0,0,0.25);}
+nav{text-align:center;margin:1rem;}
+nav a{margin:0 1rem;font-weight:bold;}
+.terminal{font-size:1.2rem;color:#00ffe7;}
+.skill-bar{margin:1rem 0;}
+.skill-bar span{display:block;margin-bottom:0.3rem;}
+.skill{height:10px;background:rgba(255,255,255,0.2);border-radius:5px;overflow:hidden;}
+.skill-fill{height:100%;background:linear-gradient(90deg,#00ffe7,#6a11cb);}
+.project-card{margin:1rem 0;padding:1rem;border-left:3px solid #00ffe7;}
+form input,form textarea{width:100%;margin:0.5rem 0;padding:0.8rem;border:none;border-radius:8px;background:rgba(255,255,255,0.2);color:#fff;}
+form button{background:#00ffe7;border:none;padding:0.8rem 1.5rem;border-radius:8px;cursor:pointer;font-weight:bold;}
